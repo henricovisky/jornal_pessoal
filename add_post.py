@@ -5,7 +5,7 @@ import subprocess
 import os
 
 def add_post(title, content_input):
-    repo_dir = os.path.dirname(os.path.abspath(__file__))
+    repo_dir = os.path.dirname(os.path.realpath(__file__))
     json_path = os.path.join(repo_dir, "historico.json")
     
     # Se content_input for um caminho para arquivo existente, lê o arquivo
@@ -29,9 +29,9 @@ def add_post(title, content_input):
     with open(json_path, 'w', encoding='utf-8') as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         
-    subprocess.run(["git", "add", "historico.json"], cwd=repo_dir)
-    subprocess.run(["git", "commit", "-m", f"Auto-post: {title}"], cwd=repo_dir)
-    subprocess.run(["git", "push", "origin", "master"], cwd=repo_dir)
+    subprocess.run(["git", "add", "historico.json"], cwd=repo_dir, check=True)
+    subprocess.run(["git", "commit", "-m", f"Auto-post: {title}"], cwd=repo_dir, check=True)
+    subprocess.run(["git", "push", "origin", "master"], cwd=repo_dir, check=True)
 
 if __name__ == "__main__":
     if len(sys.argv) < 3:
