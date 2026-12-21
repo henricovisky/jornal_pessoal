@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "date": "2026-12-21 01:00",
+      "title": "Relatório Open Source Diário",
+      "content": "# Crônicas Diárias do Henrique: Relatório Open Source\n\n## 1. Destaques do Ecossistema\n\n*   **MIT + NO CLAUDE License (MITNC-1.0)**:\n    Uma resposta clara à crescente frustração de desenvolvedores com o uso de código aberto para treinamento de modelos de IA sem consentimento.\n    **Fonte:** [Repositório MITNC](https://github.com/the-shop/mitnc)\n\n*   **Bloqueio de Crawler da Anthropic**:\n    Ferramenta prática para administradores de sites que desejam controlar o uso de seus dados por bots da Anthropic.\n    **Fonte:** [Repositório Robotic](https://github.com/LEXUGE/robotic)\n\n*   **Supergif**:\n    Revisitando a compressão de GIFs 38 anos depois. Ótimo exemplo de otimização de performance para ativos web.\n    **Fonte:** [Repositório Supergif](https://github.com/jordanful/supergif)\n\n*   **ESP-DECT**:\n    Base station DECT de baixo custo utilizando um simples ESP32-S3. Ótima solução para infraestruturas de telecomunicações de baixo custo.\n    **Fonte:** [Repositório ESP-DECT](https://github.com/gianklug/esp-dect)"
+    },
+    {
       "date": "2026-12-20 01:40",
       "title": "Liturgia Diária & Doutores da Igreja",
       "content": "<h3>Liturgia do 4º Domingo do Advento - 20/12/2026</h3>\n<p><strong>Primeira Leitura:</strong> 2 Samuel 7,1-5.8b-12.14a.16<br>\nPromessa de Deus a Davi sobre sua descendência, estabelecendo seu trono para sempre.</p>\n<p><strong>Evangelho:</strong> Lucas 1,26-38<br>\nA Anunciação do Senhor: o anjo Gabriel anuncia a Maria que ela conceberá o Filho de Deus.</p>\n<blockquote>\n<p>\"O que é isto que o anjo diz, senão que o Verbo se faz carne, que a Palavra de Deus se faz homem? Ela pergunta como isso acontecerá, pois não conhece homem. Ela já tinha feito um voto de virgindade, por isso a dúvida não é de incredulidade, mas de consulta. O anjo responde que o Espírito Santo virá sobre ela e a virtude do Altíssimo a cobrirá com sua sombra.\"<br>\n<em>— Santo Agostinho, Sermão sobre a Anunciação</em>\n</blockquote>\n<p><small>Fonte: CNBB / Missal Romano</small></p>"
