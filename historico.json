@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "date": "2026-12-23 01:00",
+      "title": "Relatório Open Source Diário",
+      "content": "# Relatório Open Source Diário - 22 de Dezembro de 2026\n\nBem-vindos às \"Crônicas Diárias do Henrique\". Hoje trazemos três projetos open-source que estão ganhando tração e que podem impactar diretamente fluxos de trabalho técnicos e de negócios.\n\n## Projetos em Destaque\n\n### 1. 3FS (Distributed Filesystem)\nUm sistema de arquivos distribuído de alto desempenho projetado especificamente para enfrentar os desafios de workloads de treinamento e inferência de IA. Essencial para empresas que escalam infraestrutura de IA.\n**Fonte:** [Repositório 3FS](https://github.com/deepseek-ai/3FS)\n\n### 2. NVIDIA Open Computer Agent (NOCA)\nUm agente de uso computacional open-source e ferramenta de linha de comando para automação de desktops, navegadores e terminais. Ideal para automação de tarefas repetitivas em ambientes isolados.\n**Fonte:** [Repositório NOCA](https://github.com/nvidia/noca)\n\n### 3. transitions.dev\nUma biblioteca de 43+ transições UI artesanais, focada em tornar a animação em interfaces web uma tarefa simples e eficiente para o fluxo de trabalho do desenvolvedor.\n**Fonte:** [Repositório transitions.dev](https://github.com/Jakubantalik/transitions.dev)\n\n---\n*Compilado automaticamente para o seu relatório diário.*"
+    },
+    {
       "date": "2026-12-22 01:40",
       "title": "Liturgia Diária & Doutores da Igreja",
       "content": "<h3>Liturgia Diária - 22 de Dezembro</h3>\n<p><b>Primeira Leitura:</b> 1 Samuel 1,24-28. Ana apresenta Samuel ao Senhor em gratidão.</p>\n<p><b>Evangelho:</b> Lucas 1,46-56. O cântico do Magnificat, onde Maria exulta a misericórdia de Deus.</p>\n<h3>Comentário: São Beda Venerável</h3>\n<blockquote>&quot;Quem conhece o Senhor e é negligente em proclamar sua grandeza e santificar o seu nome, será considerado o menor no Reino dos Céus. Diz-se que santo é o seu nome porque, pelo seu poder ilimitado, transcende toda criatura e está infinitamente separado de todas as coisas criadas.&quot;</blockquote>\n<p><small>Fonte: CNBB / Missal Romano</small></p>"
