@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "date": "2026-12-28 01:01",
+      "title": "Relatório Open Source Diário",
+      "content": "# Crônicas Diárias do Henrique: Destaques Open Source\n\nRelatório diário sobre ferramentas que impulsionam negócios e produtividade.\n\n## Projetos em Destaque\n\n- **[MinerU](https://github.com/opendatalab/MinerU)**: Ferramenta essencial para fluxos de trabalho com IA. Transforma documentos complexos, como PDFs e Office, em formato Markdown/JSON estruturado, pronto para consumo de LLMs. Ideal para automação de análise de dados.\n- **[Horizon](https://github.com/Thysrael/Horizon)**: Radar de notícias personalizado com IA. Gera briefings diários automaticamente, economizando tempo de triagem de informações. Uma excelente adição para monitoramento de mercado.\n- **[Google OR-Tools](https://github.com/google/or-tools)**: Pacote de software de código aberto para otimização combinatória. Resolve problemas complexos de roteamento, agendamento e logística — fundamental para eficiência operacional em negócios.\n\n---\n*Mantenha-se eficiente.*"
+    },
+    {
       "date": "2026-12-27 01:40",
       "title": "Liturgia Diária & Doutores da Igreja",
       "content": "<h3>Liturgia da Festa da Sagrada Família</h3>\n<p><strong>Primeira Leitura (Eclo 3, 3-7.14-17a):</strong> O Livro do Eclesiástico nos exorta a honrar pai e mãe, prometendo que essa virtude repara pecados e traz alegria. \"Quem honra o seu pai, alcança o perdão dos pecados... Quem respeita a sua mãe é como alguém que ajunta tesouros.\"</p>\n<p><strong>Evangelho (Lc 2, 22-40):</strong> O relato da apresentação de Jesus no Templo e a profecia de Simeão sobre a missão de Jesus e o sofrimento de Maria. \"O menino crescia e robustecia-se, cheio de sabedoria; e a graça de Deus estava sobre ele.\"</p>\n<blockquote>\n\"Que a vossa casa seja uma pequena igreja, pois a virtude dos pais é o melhor legado que podem deixar aos filhos.\" — São João Crisóstomo\n</blockquote>\n<p><small>Fonte: CNBB / Missal Romano</small></p>"
