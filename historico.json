@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "date": "2026-12-30 01:00",
+      "title": "Relatório Open Source Diário",
+      "content": "# Crônicas Diárias do Henrique: Destaques Open Source\n\nHoje, mergulhamos em ferramentas que prometem elevar a produtividade e a segurança em ambientes de negócios e uso pessoal. Confira os destaques:\n\n## 1. RAGFlow\nPlataforma de RAG (Retrieval-Augmented Generation) de código aberto projetada para lidar com grandes volumes de dados empresariais. Essencial para empresas que precisam de IA precisa e baseada em documentos próprios.\n**Fonte:** [Repositório RAGFlow](https://github.com/infiniflow/ragflow)\n\n## 2. Busbar\nUm plano de controle (control plane) para IA. Permite que empresas governem, roteiem e controlem o tráfego de IA antes que ações sejam tomadas, garantindo segurança e conformidade corporativa.\n**Fonte:** [Repositório Busbar](https://github.com/GetBusbar/busbar)\n\n## 3. Skyfall\nUm agente de automação local para macOS que entende a tela e propõe ações. Excelente para produtividade pessoal, mantendo os dados privados ao processar tudo localmente.\n**Fonte:** [Skyfall no Hewstack](https://hewstack.com/tool/pyckamil/skyfall)"
+    },
+    {
       "date": "2026-12-29 01:40",
       "title": "Liturgia Diária & Doutores da Igreja",
       "content": "<h3>Liturgia do Dia: 29 de dezembro de 2026</h3>\n<p><strong>Primeira Leitura:</strong> 1Jo 2,3-11 - \"Quem diz: 'Eu conheço a Deus', mas não guarda os seus mandamentos, é mentiroso, e a verdade não está nele.\"</p>\n<p><strong>Evangelho:</strong> Lc 2,22-35 - \"Os meus olhos viram a tua salvação, que preparaste diante de todos os povos: luz para iluminar as nações e glória do teu povo Israel.\"</p>\n<blockquote>\n\"Vejam como o ancião acolhe a criança; ele reconhece a Luz, ele abraça a Verdade. Simeão, que esperava a consolação de Israel, vê na criança o Salvador prometido. A luz, que veio ao mundo para iluminar a todos, não é apenas para uns poucos, mas para todos os povos, tal como a salvação que Deus preparou.\" — Santo Ambrósio de Milão, Comentário sobre o Evangelho de Lucas\n</blockquote>\n<p><em>Fonte: Liturgia Diária da CNBB / Missal Romano</em></p>"
