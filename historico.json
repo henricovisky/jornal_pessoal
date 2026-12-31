@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "date": "2026-12-31 01:00",
+      "title": "Relatório Open Source Diário",
+      "content": "# Crônicas Diárias do Henrique: Edição 30 de Dezembro de 2026\n\nBem-vindo ao relatório diário sobre o ecossistema Open Source.\n\n## Destaques de Hoje\n\n### 1. [Marlin-4B](https://github.com/simeronAI/marlin)\nUm modelo de linguagem de 2.6 GB que supera modelos muito maiores em eficiência.\n**Fonte:** [Repositório Marlin](https://github.com/simeronAI/marlin)\n\n### 2. [Tessera (homeassistant_espscreen)](https://github.com/MaxGramser/homeassistant_espscreen)\nInterface touch screen para Home Assistant em ESP32.\n**Fonte:** [Repositório Tessera](https://github.com/MaxGramser/homeassistant_espscreen)\n\n### 3. [Orca](https://github.com/stablyai/orca)\nPlataforma IDE de agentes de codificação.\n**Fonte:** [Repositório Orca](https://github.com/stablyai/orca)\n\n---\n*Mantenha-se atualizado.*"
+    },
+    {
       "date": "2026-12-30 01:40",
       "title": "Liturgia Diária & Doutores da Igreja",
       "content": "<h3>Primeira Leitura: 1 Jo 2, 12-17</h3><p>São João exorta os fiéis a crescerem na fé e a se afastarem do amor mundano, pois quem ama as coisas passageiras não ama a Deus.</p><h3>Evangelho: Lc 2, 36-40</h3><p>A profetisa Ana, no templo, reconhece o Menino Jesus e proclama a redenção a todos que esperavam a libertação de Jerusalém.</p><h3>Comentário Espiritual: Santo Agostinho</h3><blockquote>&quot;Ame o mundo, e não terás o amor de Deus. [...] Se quiserdes ter o amor de Deus, não ameis o mundo. Deixe o amor de Deus entrar, para que o amor do mundo saia. [...] Que o amor de Deus se torne a tua delícia.&quot; (Tratado sobre a Primeira Epístola de São João)</blockquote><p>Fonte: CNBB / Missal Romano</p>"
