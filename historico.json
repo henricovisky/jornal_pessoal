@@ -1,6 +1,11 @@
 {
   "posts": [
     {
+      "date": "2027-01-02 01:00",
+      "title": "Relatório Open Source Diário",
+      "content": "# Crônicas Diárias do Henrique: Relatório Open Source\n\n## Destaques de Hoje\n\n1. **[HeyPuter/everything](https://github.com/HeyPuter/everything)**: Alternativa open-source baseada em navegador para suítes de escritório proprietárias. Foco em soberania de dados.\n2. **[TwentyHQ/twenty](https://github.com/twentyhq/twenty)**: Alternativa ao Salesforce com foco em IA para gestão de CRM.\n3. **[AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)**: Espaço de trabalho colaborativo AI, alternativa ao Notion com controle de dados local.\n4. **[Documenso](https://github.com/documenso/documenso)**: Infraestrutura de assinatura de documentos auto-hospedável."
+    },
+    {
       "date": "2027-01-01 01:40",
       "title": "Liturgia Diária & Doutores da Igreja",
       "content": "<h3>Primeira Leitura: Atos 15, 7-21</h3>\n<p>Resumo: O Concílio de Jerusalém, sob a presidência de Pedro, decide que os pagãos convertidos não precisam se submeter à lei mosaica da circuncisão, mas apenas abster-se da idolatria e impurezas, reafirmando que a salvação vem pela graça do Senhor Jesus.</p>\n\n<h3>Evangelho: João 15, 9-11</h3>\n<p>Texto central: \"Como o Pai me amou, assim também eu vos amei. Permanecei no meu amor. Se guardardes os meus mandamentos, permanecereis no meu amor, assim como eu guardei os mandamentos do meu Pai e permaneço no seu amor. Disse-vos estas coisas para que a minha alegria esteja em vós e a vossa alegria seja completa.\"</p>\n\n<blockquote>Comentário de Santo Agostinho: \"Se, pois, os discípulos de Cristo permanecerem no Seu amor, terão a alegria plena. E quem nos garante que permaneceremos no Seu amor? O cumprimento dos Seus mandamentos. Se guardardes os meus mandamentos, permanecereis no meu amor. O amor que Cristo nos tem é a causa do nosso, e a permanência no Seu amor é a garantia da nossa alegria.\"</blockquote>\n\n<p><small>Fonte: Liturgia da Igreja Católica no Brasil (CNBB) / Missal Romano</small></p>"
